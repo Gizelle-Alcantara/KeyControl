@@ -1,0 +1,15 @@
+KEYCONTROL SENAI - DOCENTES E PROGRAMACAO
+
+1. Extraia TODO o ZIP.
+2. Tenha Node.js 24 ou superior instalado.
+3. Abra INICIAR_WINDOWS.cmd.
+4. Abra http://localhost:4317 no navegador deste computador.
+5. Use o codigo do terminal para configurar o administrador.
+6. Cadastre docentes (e-mail real e senha temporaria) e ambientes.
+7. Em Importar programacao, selecione o XLS e confira antes de salvar.
+
+ATUALIZACAO: pare a versao anterior e faca backup da pasta data antes de usar esta versao. Leia README.md para preservar seus dados.
+
+CELULARES: o endereco localhost NAO funciona em outros aparelhos. A TI precisa configurar um servidor HTTPS. Consulte docs/SERVIDOR_HTTPS.md. Nao existe endereco online publicado nesta entrega.
+
+O pacote nao contem contas reais, senhas padrao ou os dados da planilha enviada.

@@ -1,0 +1,9 @@
+Verificacao da versao entregue
+
+- Compilacao de producao e checagem TypeScript aprovadas.
+- 51 testes automatizados aprovados em Node.js/SQLite no Linux.
+- Lint sem erros; um aviso sobre a imagem local do QR Code.
+- RptReport.xls lido: 14 registros. Importacao em banco temporario produziu 13 reservas com agrupamento confirmado e zero duplicatas na repeticao.
+- Horarios, e-mails, quantidades e capacidades dos testes eram sinteticos, nao cadastros reais.
+- Sem teste visual em navegador, teste fisico em Windows/celular ou instalacao HTTPS.
+- O acesso dos docentes na rede ainda depende de instalacao pela TI.
